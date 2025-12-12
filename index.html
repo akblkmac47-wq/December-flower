@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css?v=18">
+    <title>Flowers</title>
+</head>
+    
+<body class="not-loaded">
+    <!-- Arka plan müziği: proje köküne 'ses.mp3' adıyla koyun -->
+    <audio id="bg-music" src="ses.mp3" preload="auto" loop></audio>
+    <div id="music-cta" aria-live="polite" style="
+      position:fixed; inset:0; background:rgba(0,0,0,.75);
+      display:flex; align-items:center; justify-content:center; flex-direction:column;
+      gap:14px; color:#fff; font:600 18px/1.2 Arial;
+      z-index:9999;
+    ">
+      <div>Ses için tıkla</div>
+      <button id="music-cta-btn" type="button" style="
+        padding:12px 18px; border:0; border-radius:10px;
+        font:600 16px Arial; cursor:pointer;
+      ">Müziği Başlat 🎵</button>
+    </div>
+    <div class="night"></div>
+    <div class="flowers">
+      <div class="flower flower--1">
+        <div class="kokina-cluster">
+          <div class="kokina-cluster__berry kokina-cluster__berry--1"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--2"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--3"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--4"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--5"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--6"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--7"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--8"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--9"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--10"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--11"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--12"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+          <div class="flower__line__leaf flower__line__leaf--5"></div>
+          <div class="flower__line__leaf flower__line__leaf--6"></div>
+        </div>
+      </div>
+  
+      <div class="flower flower--2">
+        <div class="flower__leafs flower__leafs--2">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle"></div>
+  
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+  
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+  
+      <div class="flower flower--3">
+        <div class="flower__leafs flower__leafs--3">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle"></div>
+  
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+  
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--4">
+        <div class="flower__leafs flower__leafs--4">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__white-circle"></div>
+  
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+          <div class="flower__line__leaf flower__line__leaf--5"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--5">
+        <div class="kokina-cluster">
+          <div class="kokina-cluster__berry kokina-cluster__berry--1"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--2"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--3"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--4"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--5"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--6"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--7"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--8"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--9"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--10"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--11"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--12"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--6 flower-dahlia">
+        <div class="flower__leafs flower__leafs--6">
+          <div class="flower__leaf flower__leaf--1" style="background-color: #ff6b9d;"></div>
+          <div class="flower__leaf flower__leaf--2" style="background-color: #ff5580;"></div>
+          <div class="flower__leaf flower__leaf--3" style="background-color: #ff8cb3;"></div>
+          <div class="flower__leaf flower__leaf--4" style="background-color: #ff4466;"></div>
+          <div class="flower__leaf" style="width: 5vmin; height: 5vmin; background-color: #ffdd00; border-radius: 50%;"></div>
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+        </div>
+      </div>
+
+      <!-- Küçük boy ekstra çiçekler -->
+      <div class="flower flower--2 flower--small" style="left: 14%; bottom: 9vmin; transform: rotate(-6deg) scale(0.78);">
+        <div class="kokina-cluster">
+          <div class="kokina-cluster__berry kokina-cluster__berry--1"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--2"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--3"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--4"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--5"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--6"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--7"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--8"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--9"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--10"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--11"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--12"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--3 flower--small" style="left: 46%; bottom: 10vmin; transform: rotate(10deg) scale(0.8);">
+        <div class="kokina-cluster">
+          <div class="kokina-cluster__berry kokina-cluster__berry--1"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--2"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--3"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--4"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--5"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--6"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--7"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--8"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--9"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--10"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--11"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--12"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--4 flower--small" style="left: 76%; bottom: 8vmin; transform: rotate(-14deg) scale(0.76);">
+        <div class="kokina-cluster">
+          <div class="kokina-cluster__berry kokina-cluster__berry--1"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--2"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--3"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--4"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--5"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--6"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--7"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--8"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--9"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--10"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--11"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--12"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+          <div class="flower__line__leaf flower__line__leaf--5"></div>
+        </div>
+      </div>
+
+      <!-- Ek çiçek kopyaları -->
+      <div class="flower flower--2" style="left: 15%; bottom: 12vmin; transform: rotate(-8deg) scale(0.8);">
+        <div class="kokina-cluster">
+          <div class="kokina-cluster__berry kokina-cluster__berry--1"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--2"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--3"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--4"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--5"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--6"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--7"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--8"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--9"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--10"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--11"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--12"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--3" style="left: 60%; bottom: 14vmin; transform: rotate(12deg) scale(0.9);">
+        <div class="kokina-cluster">
+          <div class="kokina-cluster__berry kokina-cluster__berry--1"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--2"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--3"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--4"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--5"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--6"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--7"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--8"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--9"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--10"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--11"></div>
+          <div class="kokina-cluster__berry kokina-cluster__berry--12"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+  
+      <div class="grow-ans" style="--d:1.2s">
+        <div class="flower__g-long">
+          <div class="flower__g-long__top"></div>
+          <div class="flower__g-long__bottom"></div>
+        </div>
+      </div>
+  
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--1">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--2">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <!-- Ek yeşil ot demetleri -->
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--1" style="left: 12vmin; bottom: 10vmin; transform: rotate(-18deg) scale(0.85);">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+
+      <div class="growing-grass">
+        <div class="flower__grass flower__grass--2" style="left: -18vmin; bottom: 9vmin; transform: rotate(22deg) scale(0.7);">
+          <div class="flower__grass--top"></div>
+          <div class="flower__grass--bottom"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+          <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+          <div class="flower__grass__overlay"></div>
+        </div>
+      </div>
+  
+      <div class="grow-ans" style="--d:2.4s">
+        <div class="flower__g-right flower__g-right--1">
+          <div class="leaf"></div>
+        </div>
+      </div>
+  
+      <div class="grow-ans" style="--d:2.8s">
+        <div class="flower__g-right flower__g-right--2">
+          <div class="leaf"></div>
+        </div>
+      </div>
+  
+      <div class="grow-ans" style="--d:2.8s">
+        <div class="flower__g-front">
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--1">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--2">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--3">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--4">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--5">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--6">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--7">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--8">
+            <div class="flower__g-front__leaf"></div>
+          </div>
+          <div class="flower__g-front__line"></div>
+        </div>
+      </div>
+  
+      <div class="grow-ans" style="--d:3.2s">
+        <div class="flower__g-fr">
+          <div class="leaf"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--1"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--2"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--3"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--4"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--5"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--6"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--7"></div>
+          <div class="flower__g-fr__leaf flower__g-fr__leaf--8"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--0">
+        <div class="grow-ans" style="--d:3s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:2.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:3.4s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:3.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--1">
+        <div class="grow-ans" style="--d:3.6s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:3.8s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:4s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:4.2s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--2">
+        <div class="grow-ans" style="--d:4s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:4.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:4.4s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:4.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--3">
+        <div class="grow-ans" style="--d:4s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:4.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:3s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:3.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--4">
+        <div class="grow-ans" style="--d:4s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:4.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:3s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:3.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--5">
+        <div class="grow-ans" style="--d:4s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:4.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:3s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:3.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--6">
+        <div class="grow-ans" style="--d:4.2s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:4.4s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:4.6s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:4.8s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+  
+      <div class="long-g long-g--7">
+        <div class="grow-ans" style="--d:3s">
+          <div class="leaf leaf--0"></div>
+        </div>
+        <div class="grow-ans" style="--d:3.2s">
+          <div class="leaf leaf--1"></div>
+        </div>
+        <div class="grow-ans" style="--d:3.5s">
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="grow-ans" style="--d:3.6s">
+          <div class="leaf leaf--3"></div>
+        </div>
+      </div>
+
+    </div>
+<script src="main.js?v=2" defer></script>
+</body>
+</html>
